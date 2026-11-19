@@ -73,7 +73,7 @@ Professor: Dr. Scott Noakes
 | `Midterm`       | `30%`  |
 | `Quizzes`       | `10%`  |
 | `Seminar Breifs`| `15%`  |
-| `Final Exam`    | `20%`  |
+| `Final Paper`   | `20%`  |
 
 ## Letter Grade Breakdown
 | Letter |   Score    |
