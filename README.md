@@ -22,7 +22,7 @@
 <summary>📖 Table of Contents</summary>
 <br />
 
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#table-of-contents)
+[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/water.png)](#table-of-contents)
 
 ## Table of Contents
 
@@ -33,19 +33,19 @@
 - [ReGrade Policy](#regrade-policy)
 </details>
 
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#personnel)
+[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/water.png)](#personnel)
 
 ## Personnel
 Professor: Dr. Scott Noakes
 
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#directory-structure)
+[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/water.png)](#directory-structure)
 
 ## Materials
 * Dive Gear ($350)
 * SSI Textbook ($135)
 * Vortex Springs Trip ($410)
 
- [![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#topics)
+ [![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/water.png)](#topics)
 
 ## Topics
 |  Chap  |               Topic                    |
@@ -63,7 +63,7 @@ Professor: Dr. Scott Noakes
 | `ch13` | `Marine Plastics`                      |
 | `ch14` | `Marine Ecology`                       |
 
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#grading)
+[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/water.png)](#grading)
 
 ## Grading Weights
 |      Tag        | Weight |
@@ -92,13 +92,13 @@ Professor: Dr. Scott Noakes
 | `F`    | `[0, 60)`  |
 
 
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#regrade-policy)
+[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/water.png)](#regrade-policy)
 
 ## ReGrade Policy
 
 Students will be given the opportunity to meet with the instructor to make up exams ASAP.
 
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#footer)
+[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/water.png)](#footer)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-red.svg)](https://opensource.org/license/mit)
 
