@@ -1,7 +1,7 @@
 # SCUBA Assembly
 
 <p align="left">
-  <img src="https://github.com/thespcrewroy/MARS4740-ScientificDiving/blob/main/assets/2-15.jpg""/>
+  <img src="https://github.com/thespcrewroy/MARS4740-ScientificDiving/blob/main/assets/2-15.jpg"/>
 </p>
 
 1. Place the BC on the Cylinder

@@ -9,7 +9,7 @@
 <br>
 
 <p align="left">
-  <img src="https://github.com/thespcrewroy/MARS4740-ScientificDiving/blob/main/assets/1-9.jpg""/>
+  <img src="https://github.com/thespcrewroy/MARS4740-ScientificDiving/blob/main/assets/1-9.jpg"/>
 </p>
 
 > The deeper we dive, the more warm colors (red, orange, yellow) diminish in intensity and virtually disappear until we see only blues and purples. This is called absorption.
