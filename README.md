@@ -2,7 +2,7 @@
 <h1 align="center">Scientific Diving (MARS 4740L)</h1>
 <p align="center">
 <a href="https://github.com/thespcrewroy/CSCI-4370/graphs/framework"><img alt="Framework" src="https://img.shields.io/badge/Markdown-grey.svg" height="20"/></a>
-<a href="http://creativecommons.org/licenses/by-nc-nd/4.0/"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-red.svg" height="20"/></a>
+<a href="https://opensource.org/license/mit"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-red.svg" height="20"/></a>
 
 <p align="center">
 
