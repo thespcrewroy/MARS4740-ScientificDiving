@@ -1,7 +1,7 @@
 # The Buoyancy System
 
 <p align="left">
-  <img src="https://github.com/thespcrewroy/MARS4740-ScientificDiving/blob/main/assets/2-13.jpg""/>
+  <img src="https://github.com/thespcrewroy/MARS4740-ScientificDiving/blob/main/assets/2-13.jpg"/>
 </p>
 
 1. ADV-Jacket/Front-Adjustable
@@ -10,7 +10,7 @@
 
 
 <p align="left">
-  <img src="https://github.com/thespcrewroy/MARS4740-ScientificDiving/blob/main/assets/2-14.jpg""/>
+  <img src="https://github.com/thespcrewroy/MARS4740-ScientificDiving/blob/main/assets/2-14.jpg"/>
 </p>
 
 1. Adjustment Strap
@@ -21,7 +21,7 @@
 
 
 <p align="left">
-  <img src="https://github.com/thespcrewroy/MARS4740-ScientificDiving/blob/main/assets/2-15.jpg""/>
+  <img src="https://github.com/thespcrewroy/MARS4740-ScientificDiving/blob/main/assets/2-15.jpg"/>
 </p>
 
 > To compensate for the positive buoyancy of your body and your exposure suit, you will need additional weights to descend. Weight belts and weight pockets are designed to easily disengage in case of emergency.

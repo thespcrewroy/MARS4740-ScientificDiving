@@ -1,4 +1,4 @@
-# Diving Oppurtunities
+# Diving Opportunities
 
 <p align="left">
   <img src="https://github.com/thespcrewroy/MARS4740-ScientificDiving/blob/main/assets/5-68.jpg"/>

@@ -72,7 +72,7 @@ Professor: Dr. Scott Noakes
 | `Pool Lab`      | `15%`  |
 | `Midterm`       | `30%`  |
 | `Quizzes`       | `10%`  |
-| `Seminar Breifs`| `15%`  |
+| `Seminar Briefs`| `15%`  |
 | `Final Paper`   | `20%`  |
 
 ## Letter Grade Breakdown
